@@ -11,7 +11,7 @@ I'm a Computational Modeling and Data Analytics (CMDA) student at **Virginia Tec
 
 ## Tools I use
 
-Python · Java · TypeScript · Swift · Supabase (PostgreSQL) · Git
+Python · Java · TypeScript · Supabase (PostgreSQL) · Git
 
 ## Find me
 
