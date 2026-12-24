@@ -1,6 +1,6 @@
 # Hi, I'm Kushal 👋
 
-I'm a Computational Modeling and Data Analytics (CMDA) student at **Virginia Tech** who likes building things people actually use. I'm looking for **Summer 2027 software engineering internships**, especially at startups.
+I'm a Computational Modeling and Data Analytics (CMDA) student at **Virginia Tech** who likes building things people actually use. I'm looking for **Summer 2027 software engineering internships.**
 
 ## What I'm working on
 
